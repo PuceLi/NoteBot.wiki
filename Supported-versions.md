@@ -1,6 +1,6 @@
 # Platform
 
-- Windows
+- Windows(Client)
 
 # LeviLamina versions
 
